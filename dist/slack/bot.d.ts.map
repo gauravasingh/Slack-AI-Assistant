@@ -1,0 +1,1 @@
+{"version":3,"file":"bot.d.ts","sourceRoot":"","sources":["../../src/slack/bot.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,GAAG,EAAyD,MAAM,aAAa,CAAC;AACzF,OAAO,EAAE,SAAS,EAAE,MAAM,gBAAgB,CAAC;AAiB3C,eAAO,MAAM,QAAQ,0CAKnB,CAAC;AAGH,eAAO,MAAM,SAAS,WAAuC,CAAC;AA6a9D,wBAAsB,aAAa,IAAI,OAAO,CAAC,IAAI,CAAC,CAenD;AAED,wBAAsB,YAAY,IAAI,OAAO,CAAC,IAAI,CAAC,CAIlD"}

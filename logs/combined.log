@@ -1,0 +1,97 @@
+2026-02-16 15:49:39 [info]: Initializing database schema... {"module":"database"}
+2026-02-16 15:49:39 [info]: Database schema initialized {"module":"database"}
+2026-02-16 15:49:39 [info]: Slack client initialized with token: xoxb-dummy... {"module":"slack-actions"}
+2026-02-16 15:49:39 [warn]: No SLACK_USER_TOKEN configured - reminders will use scheduled DMs instead {"module":"slack-actions"}
+2026-02-16 15:49:39 [info]: ================================================== {"module":"main"}
+2026-02-16 15:49:39 [info]: Starting Slack AI Assistant v2 {"module":"main"}
+2026-02-16 15:49:39 [info]: ================================================== {"module":"main"}
+2026-02-16 15:49:39 [info]: Initializing database... {"module":"main"}
+2026-02-16 15:49:39 [info]: Database ready {"module":"database"}
+2026-02-16 15:49:39 [info]: ✅ Database initialized {"module":"main"}
+2026-02-16 15:49:39 [info]: ⏭️  RAG system disabled {"module":"main"}
+2026-02-16 15:49:39 [info]: ⏭️  Memory system disabled {"module":"main"}
+2026-02-16 15:49:39 [info]: Initializing MCP servers... {"module":"main"}
+2026-02-16 15:49:39 [info]: Initializing MCP servers... {"module":"mcp-client"}
+2026-02-16 15:49:39 [info]: Building MCP config from environment variables {"module":"mcp-config"}
+2026-02-16 15:49:39 [warn]: GitHub MCP server not configured (missing GITHUB_PERSONAL_ACCESS_TOKEN) {"module":"mcp-config"}
+2026-02-16 15:49:39 [warn]: Notion MCP server not configured (missing NOTION_API_TOKEN) {"module":"mcp-config"}
+2026-02-16 15:49:39 [warn]: No MCP servers configured {"module":"mcp-client"}
+2026-02-16 15:49:39 [info]: ⏭️  No MCP servers connected (set GITHUB_PERSONAL_ACCESS_TOKEN or NOTION_API_TOKEN) {"module":"main"}
+2026-02-16 15:49:39 [info]: Starting task scheduler... {"module":"main"}
+2026-02-16 15:49:39 [info]: Starting task scheduler {"module":"scheduler"}
+2026-02-16 15:49:39 [info]: ✅ Task scheduler started {"module":"main"}
+2026-02-16 15:49:39 [info]: Starting Slack app... {"module":"main"}
+2026-02-16 15:49:39 [error]: Unhandled rejection {"module":"main","reason":{"code":"slack_webapi_platform_error","data":{"ok":false,"error":"invalid_auth","response_metadata":{}}},"promise":{}}
+2026-02-16 15:49:40 [error]: Failed to start Slack app {"module":"slack","error":{"code":"slack_webapi_platform_error","data":{"ok":false,"error":"invalid_auth","response_metadata":{}}}}
+2026-02-16 15:49:43 [info]: Initializing database schema... {"module":"database"}
+2026-02-16 15:49:43 [info]: Database schema initialized {"module":"database"}
+2026-02-16 15:49:43 [info]: Slack client initialized with token: xoxb-dummy... {"module":"slack-actions"}
+2026-02-16 15:49:43 [warn]: No SLACK_USER_TOKEN configured - reminders will use scheduled DMs instead {"module":"slack-actions"}
+2026-02-16 15:49:43 [info]: ================================================== {"module":"main"}
+2026-02-16 15:49:43 [info]: Starting Slack AI Assistant v2 {"module":"main"}
+2026-02-16 15:49:43 [info]: ================================================== {"module":"main"}
+2026-02-16 15:49:43 [info]: Initializing database... {"module":"main"}
+2026-02-16 15:49:43 [info]: Database ready {"module":"database"}
+2026-02-16 15:49:43 [info]: ✅ Database initialized {"module":"main"}
+2026-02-16 15:49:43 [info]: ⏭️  RAG system disabled {"module":"main"}
+2026-02-16 15:49:43 [info]: ⏭️  Memory system disabled {"module":"main"}
+2026-02-16 15:49:43 [info]: Initializing MCP servers... {"module":"main"}
+2026-02-16 15:49:43 [info]: Initializing MCP servers... {"module":"mcp-client"}
+2026-02-16 15:49:43 [info]: Building MCP config from environment variables {"module":"mcp-config"}
+2026-02-16 15:49:43 [warn]: GitHub MCP server not configured (missing GITHUB_PERSONAL_ACCESS_TOKEN) {"module":"mcp-config"}
+2026-02-16 15:49:43 [warn]: Notion MCP server not configured (missing NOTION_API_TOKEN) {"module":"mcp-config"}
+2026-02-16 15:49:43 [warn]: No MCP servers configured {"module":"mcp-client"}
+2026-02-16 15:49:43 [info]: ⏭️  No MCP servers connected (set GITHUB_PERSONAL_ACCESS_TOKEN or NOTION_API_TOKEN) {"module":"main"}
+2026-02-16 15:49:43 [info]: Starting task scheduler... {"module":"main"}
+2026-02-16 15:49:43 [info]: Starting task scheduler {"module":"scheduler"}
+2026-02-16 15:49:43 [info]: ✅ Task scheduler started {"module":"main"}
+2026-02-16 15:49:43 [info]: Starting Slack app... {"module":"main"}
+2026-02-16 15:49:44 [error]: Failed to start Slack app {"module":"slack","error":{"code":"slack_webapi_platform_error","data":{"ok":false,"error":"invalid_auth","response_metadata":{}}}}
+2026-02-16 15:53:33 [info]: Initializing database schema... {"module":"database"}
+2026-02-16 15:53:33 [info]: Database schema initialized {"module":"database"}
+2026-02-16 15:53:33 [info]: Slack client initialized with token: xoxb-dummy... {"module":"slack-actions"}
+2026-02-16 15:53:33 [warn]: No SLACK_USER_TOKEN configured - reminders will use scheduled DMs instead {"module":"slack-actions"}
+2026-02-16 15:53:33 [info]: ================================================== {"module":"main"}
+2026-02-16 15:53:33 [info]: Starting Slack AI Assistant v2 {"module":"main"}
+2026-02-16 15:53:33 [info]: ================================================== {"module":"main"}
+2026-02-16 15:53:33 [info]: Initializing database... {"module":"main"}
+2026-02-16 15:53:33 [info]: Database ready {"module":"database"}
+2026-02-16 15:53:33 [info]: ✅ Database initialized {"module":"main"}
+2026-02-16 15:53:33 [info]: ⏭️  RAG system disabled {"module":"main"}
+2026-02-16 15:53:33 [info]: ⏭️  Memory system disabled {"module":"main"}
+2026-02-16 15:53:33 [info]: Initializing MCP servers... {"module":"main"}
+2026-02-16 15:53:33 [info]: Initializing MCP servers... {"module":"mcp-client"}
+2026-02-16 15:53:33 [info]: Building MCP config from environment variables {"module":"mcp-config"}
+2026-02-16 15:53:33 [warn]: GitHub MCP server not configured (missing GITHUB_PERSONAL_ACCESS_TOKEN) {"module":"mcp-config"}
+2026-02-16 15:53:33 [warn]: Notion MCP server not configured (missing NOTION_API_TOKEN) {"module":"mcp-config"}
+2026-02-16 15:53:33 [warn]: No MCP servers configured {"module":"mcp-client"}
+2026-02-16 15:53:33 [info]: ⏭️  No MCP servers connected (set GITHUB_PERSONAL_ACCESS_TOKEN or NOTION_API_TOKEN) {"module":"main"}
+2026-02-16 15:53:33 [info]: Starting task scheduler... {"module":"main"}
+2026-02-16 15:53:33 [info]: Starting task scheduler {"module":"scheduler"}
+2026-02-16 15:53:33 [info]: ✅ Task scheduler started {"module":"main"}
+2026-02-16 15:53:33 [info]: Starting Slack app... {"module":"main"}
+2026-02-16 15:53:33 [error]: Failed to start Slack app {"module":"slack","error":{"code":"slack_webapi_platform_error","data":{"ok":false,"error":"invalid_auth","response_metadata":{}}}}
+2026-02-16 15:53:38 [info]: Initializing database schema... {"module":"database"}
+2026-02-16 15:53:38 [info]: Database schema initialized {"module":"database"}
+2026-02-16 15:53:38 [info]: Slack client initialized with token: xoxb-dummy... {"module":"slack-actions"}
+2026-02-16 15:53:38 [warn]: No SLACK_USER_TOKEN configured - reminders will use scheduled DMs instead {"module":"slack-actions"}
+2026-02-16 15:53:38 [info]: ================================================== {"module":"main"}
+2026-02-16 15:53:38 [info]: Starting Slack AI Assistant v2 {"module":"main"}
+2026-02-16 15:53:38 [info]: ================================================== {"module":"main"}
+2026-02-16 15:53:38 [info]: Initializing database... {"module":"main"}
+2026-02-16 15:53:38 [info]: Database ready {"module":"database"}
+2026-02-16 15:53:38 [info]: ✅ Database initialized {"module":"main"}
+2026-02-16 15:53:38 [info]: ⏭️  RAG system disabled {"module":"main"}
+2026-02-16 15:53:38 [info]: ⏭️  Memory system disabled {"module":"main"}
+2026-02-16 15:53:38 [info]: Initializing MCP servers... {"module":"main"}
+2026-02-16 15:53:38 [info]: Initializing MCP servers... {"module":"mcp-client"}
+2026-02-16 15:53:38 [info]: Building MCP config from environment variables {"module":"mcp-config"}
+2026-02-16 15:53:38 [warn]: GitHub MCP server not configured (missing GITHUB_PERSONAL_ACCESS_TOKEN) {"module":"mcp-config"}
+2026-02-16 15:53:38 [warn]: Notion MCP server not configured (missing NOTION_API_TOKEN) {"module":"mcp-config"}
+2026-02-16 15:53:38 [warn]: No MCP servers configured {"module":"mcp-client"}
+2026-02-16 15:53:38 [info]: ⏭️  No MCP servers connected (set GITHUB_PERSONAL_ACCESS_TOKEN or NOTION_API_TOKEN) {"module":"main"}
+2026-02-16 15:53:38 [info]: Starting task scheduler... {"module":"main"}
+2026-02-16 15:53:38 [info]: Starting task scheduler {"module":"scheduler"}
+2026-02-16 15:53:38 [info]: ✅ Task scheduler started {"module":"main"}
+2026-02-16 15:53:38 [info]: Starting Slack app... {"module":"main"}
+2026-02-16 15:53:38 [error]: Failed to start Slack app {"module":"slack","error":{"code":"slack_webapi_platform_error","data":{"ok":false,"error":"invalid_auth","response_metadata":{}}}}

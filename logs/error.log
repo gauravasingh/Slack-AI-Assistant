@@ -1,0 +1,5 @@
+2026-02-16 15:49:39 [error]: Unhandled rejection {"module":"main","reason":{"code":"slack_webapi_platform_error","data":{"ok":false,"error":"invalid_auth","response_metadata":{}}},"promise":{}}
+2026-02-16 15:49:40 [error]: Failed to start Slack app {"module":"slack","error":{"code":"slack_webapi_platform_error","data":{"ok":false,"error":"invalid_auth","response_metadata":{}}}}
+2026-02-16 15:49:44 [error]: Failed to start Slack app {"module":"slack","error":{"code":"slack_webapi_platform_error","data":{"ok":false,"error":"invalid_auth","response_metadata":{}}}}
+2026-02-16 15:53:33 [error]: Failed to start Slack app {"module":"slack","error":{"code":"slack_webapi_platform_error","data":{"ok":false,"error":"invalid_auth","response_metadata":{}}}}
+2026-02-16 15:53:38 [error]: Failed to start Slack app {"module":"slack","error":{"code":"slack_webapi_platform_error","data":{"ok":false,"error":"invalid_auth","response_metadata":{}}}}
